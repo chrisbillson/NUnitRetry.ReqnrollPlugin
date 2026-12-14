@@ -72,7 +72,7 @@ jobs:
           -p:NuspecFile=NUnitRetry.ReqnrollPlugin.nuspec \
           --no-build
 
-      - name: NuGet login (OIDC → temp API key)
+      - name: Get publish token
         uses: NuGet/login@v1
         id: token
         with:
